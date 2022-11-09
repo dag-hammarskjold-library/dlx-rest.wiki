@@ -6,6 +6,8 @@
   * [[Count]]
 * [[Browse]]
 * [[Editor]]
+  * [[Record]]
+  * [[Authority Merge]]
 * [[Basket]]
 * [[Files]]
 * [[API]]
