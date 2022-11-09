@@ -1,5 +1,3 @@
-# Validations
-
 Files 
 * https://github.com/dag-hammarskjold-library/dlx-rest/blob/master/dlx_rest/static/js/validation.js
 * https://github.com/dag-hammarskjold-library/dlx-rest/blob/master/dlx_rest/static/js/jmarc.mjs
