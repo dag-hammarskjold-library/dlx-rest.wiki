@@ -16,6 +16,7 @@ Structure: validation.js exports a validationData object consisting of top-level
 * validStrings (Object) : An object whose keys correspond to subfield codes for subfields whose values must match the accompanying list of strings. 
 * isDate (Object) : An object whose keys correspond to subfield codes for subfields whose values must be a valid date. 
 
+Here is a sample validation set:
 ```
 "[collection]": {
   "[field]": {
