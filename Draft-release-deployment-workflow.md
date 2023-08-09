@@ -14,7 +14,7 @@
         1. Return to step 1 creating a new milestone encompassing only the regression issues as an incremental release target.
 10. Maintainer confirms **QAT** release has passed **QAT** testing.
 11. Maintainer consults with **QAT** users to determine if **UAT** deployment is desired. If so:
-    1. Maintainer creates a **UAT** release from the **QAT** branch.
+    1. Maintainer creates a **UAT** release from the **QAT** release tag.
         1. Maintainer deploys the app to **UAT** using the release tag.
         2. Maintainer ensures any required admin tasks are run in the **UAT** database (may not apply if no admin tasks are necessary).
         3. Notify **QAT** users that the **UAT** deployment has been updated by sharing the link to the release. **QAT** users will inform **UAT** users of the **UAT** testing procedure.
