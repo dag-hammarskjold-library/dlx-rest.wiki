@@ -20,7 +20,7 @@
         3. Notify QAT users that the UAT deployment has been updated by sharing the link to the release. QAT users will inform UAT users of the UAT testing procedure.
     2. UAT testing:
         1. Identify regressions: If there are any problems identified as a result of the QAT release that were not detected in QAT testing, record them as issues. If regressions:
-            1. Return to step 1 creating a new milestone encompassing only the regression issues as an incremental release target.
+            * Return to step 1 creating a new milestone encompassing only the regression issues as an incremental release target.
 12. Maintainer confirms UAT release has passed UAT testing.
 13. Maintainer creates a Production release from the master branch.
 14. Maintainer deploys the app to the Production environment using the release tag.
